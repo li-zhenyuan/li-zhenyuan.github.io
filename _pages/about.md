@@ -36,15 +36,16 @@ I welcome collaborations on industry-oriented security research and real-world s
 
 
 # 🔥 News
-- 📑 *2026.11*, Our paper "MazeRunner: Nonlinear Task and Clue Orchestration for LLM-driven Black-Box Automated Penetration Testing" has been accepted to **Knowledge-based Systems**.
+- 📑 *2026.12*, One paper "Pangu: Semantics-Aware Logic Decoupling for Broken Access Control Detection in Embedded Systems" is accepted by **TIFS**.
+- 📑 *2026.11*, Our paper "MazeRunner: Nonlinear Task and Clue Orchestration for LLM-driven Black-Box Automated Penetration Testing" is accepted by **Knowledge-based Systems**.
 - 🤝🏻 *2026.11*，中机博也—浙江大学 “载运装备人工智能安全创新实验室” 投入运营（地址：浙江大学宁波校区2号楼3楼），关注智能网联汽车的信息安全分析与测试（TARA），欢迎访问交流。
 - 👨🏻‍🏫 *2026.10*, 受邀在“CNCC 2026 [AI驱动漏洞发现：从工具辅助到智能体实战论坛](https://csc.cie.org.cn/subforum/11464.html)”做报告。
 - 🏗️ *2026.10*, 获**国家重点研发计划“\*\*\*\*”专项**资助，担任项目负责人 (PI；National Key R&D Program of China “\*\*\*\*” Special Project)。
-- 📑 *2026.09*, One paper "Beyond the App Store: Uncovering the Underground iOS Signing Supply Chain via Operational Data" has been accepted to **NDSS'27**.
+- 📑 *2026.09*, One paper "Beyond the App Store: Uncovering the Underground iOS Signing Supply Chain via Operational Data" is accepted by **NDSS'27**.
 - 👨🏻‍🏫 *2026.08*，受邀在“犀牛鸟中学科学人才培养计划—科研项目实践”中担任特邀指导教师。
 - 🎉 *2026.06*, 指导研究生获得浙江大学“陆氏研究生国际交流基金”资助，拟赴新加坡南洋理工大学交流3个月。
 - 🧑‍💻 *2026.06*, Invited to serve as a TPC member for **USENIX Security 2027**.
-- 📑 *2026.06*, Our paper "MINOS: A Multi-Agent Collaborative Framework for Backward Tracking" has been accepted to **ESORICS'26**.
+- 📑 *2026.06*, Our paper "MINOS: A Multi-Agent Collaborative Framework for Backward Tracking" is accepted by **ESORICS'26**.
 - 👨🏻‍🏫 *2026.06*, 受邀在“电子学会 2026网络空间安全学术大会 [网络空间威胁密态对抗与智能化防御论坛](https://csc.cie.org.cn/subforum/11464.html)”做报告。
 - 📑 *2026.06*, 论文《大语言模型驱动的多态攻击脚本生成与检测规避》 ("Large Language Models Driven Polymorphic Attack Scripts Generation and Detection Evasion")被**《计算机学报》** (Chinese Journal of Computers)录用。
 - 🧑‍💻 *2026.03*, Invited to serve as a TPC member for **RAID 2026**.
@@ -55,25 +56,25 @@ I welcome collaborations on industry-oriented security research and real-world s
 - 🎉 *2025.12*, 获**中国商业联合会科学技术进步奖一等奖** (排名 5/15；First Prize of the Science and Technology Progress Award, China General Chamber of Commerce)—“AI 驱动的网络安全检测关键技术与产业化应用” ("Key Technologies and Industrial Applications of AI-Driven Cybersecurity Detection")。
 - 🎉 *2025.12*, 获**北京市科学技术进步奖二等奖** (排名 7/10；Second Prize of Beijing Municipal Science and Technology Progress Award)—“基于反隐身机制的高隐蔽网络威胁检测与溯源关键技术及应用” ("Key Technologies and Applications for Detection and Attribution of Highly Stealthy Cyber Threats Based on Anti-Stealth Mechanisms")。
 <!-- - 🧑‍💻 *2025.12*, Invited to serve as an Early Career Editorial Board member for the journal "Digital Twins and Applications".  -->
-<!-- - 📑 *2025.11*, Our paper "Actionable, Customizable, and Causality-Preserving Cyberattack Emulation with LLM-powered Symbolic Planning" has been accepted to ACNS'26. -->
+<!-- - 📑 *2025.11*, Our paper "Actionable, Customizable, and Causality-Preserving Cyberattack Emulation with LLM-powered Symbolic Planning" is accepted by ACNS'26. -->
 - 🏗️ *2025.11*, 获**宁波市自然科学基金青年博士创新研究项目**资助，担任项目负责人 (PI；Natural Science Foundation of Ningbo, Youth Ph.D. Program)。
-- 📑 *2025.11*, Our paper "[Breaking the Bulkhead: Demystifying Cross-Namespace Reference Vulnerabilities in Kubernetes Operators](https://arxiv.org/pdf/2507.03387)" has been accepted to **NDSS'26**.
-- 📑 *2025.10*, Our paper "[Towards Scalable and Interpretable Mobile App Risk Analysis via Large Language Models](https://arxiv.org/pdf/2508.15606)" has been accepted to **ICSE'26**.
-<!-- - 📑 *2025.09*, Our paper "[Incorporating Gradients to Rules: Towards Online, Adaptive Provenance-based Intrusion Detection](https://ieeexplore.ieee.org/abstract/document/11169421/)" has been accepted to TDSC. -->
+- 📑 *2025.11*, Our paper "[Breaking the Bulkhead: Demystifying Cross-Namespace Reference Vulnerabilities in Kubernetes Operators](https://arxiv.org/pdf/2507.03387)" is accepted by **NDSS'26**.
+- 📑 *2025.10*, Our paper "[Towards Scalable and Interpretable Mobile App Risk Analysis via Large Language Models](https://arxiv.org/pdf/2508.15606)" is accepted by **ICSE'26**.
+<!-- - 📑 *2025.09*, Our paper "[Incorporating Gradients to Rules: Towards Online, Adaptive Provenance-based Intrusion Detection](https://ieeexplore.ieee.org/abstract/document/11169421/)" is accepted by TDSC. -->
 - 🏗️ *2025.07*, 获**CCF-腾讯“犀牛鸟”科研基金**资助，担任项目负责人 (PI；CCF-Tencent "Rhino-Bird" Open Research Fund)。
 <!-- - 📑 *2025.07*, Our paper "Learning in Provenance-Based Intrusion Detection: A Survey" accepted by Chinese Journal of Computers. -->
-<!-- - 📑 *2025.05*, Our paper "[The Case for Learned Provenance-based System Behavior Baseline](https://openreview.net/pdf?id=SY4owu5BK6)" has been accepted to ICML'25. -->
-- 📑 *2025.04*, Our paper "[PentestAgent: Incorporating LLM Agents to Automated Penetration Testing](https://dl.acm.org/doi/pdf/10.1145/3708821.3733882)" has been accepted to **AsiaCCS'25**.
+<!-- - 📑 *2025.05*, Our paper "[The Case for Learned Provenance-based System Behavior Baseline](https://openreview.net/pdf?id=SY4owu5BK6)" is accepted by ICML'25. -->
+- 📑 *2025.04*, Our paper "[PentestAgent: Incorporating LLM Agents to Automated Penetration Testing](https://dl.acm.org/doi/pdf/10.1145/3708821.3733882)" is accepted by **AsiaCCS'25**.
 <!-- - 🧑‍💻 *2025.03*, Invited to serve as a TPC member for "GlobalCom 2025 CISS".  -->
 - 🎉 *2024.09*, 入选**宁波市“甬江”人才工程青年项目** (Ningbo "YongJiang" Talent Programme, Youth Program)。
 - 🏗️ *2024.08*, 获**国家自然科学基金青年科学基金项目**资助，担任项目负责人 (PI；National Natural Science Foundation of China, Youth Program)。
-- 📑 *2024.08*, Our paper "Incorporating Gradients to Rules: Towards Lightweight, Adaptive Provenance-based Intrusion Detection" has been accepted to **NDSS'25**.
+- 📑 *2024.08*, Our paper "Incorporating Gradients to Rules: Towards Lightweight, Adaptive Provenance-based Intrusion Detection" is accepted by **NDSS'25**.
 
 
-<!-- - 📑 *2025.07*, Our paper "AutoSeg: Automatic Micro-segmentation Policy Generation via Configuration Analysis" has been accepted to Computer & Security. -->
+<!-- - 📑 *2025.07*, Our paper "AutoSeg: Automatic Micro-segmentation Policy Generation via Configuration Analysis" is accepted by Computer & Security. -->
 <!-- - 🏗️ *2024.12*, Granted "Leading Goose" R&D Program of Zhejiang as PI. -->
-<!-- - 📑 *2024.12*, One paper "Understanding the Business of Online Affiliate Marketing: An Empirical Study" has been accepted to INFOCOM'25. -->
-<!-- - 📑 *2024.01*, One paper "Decoding the MITRE Engenuity ATT&CK Enterprise Evaluation: An Analysis of EDR Performance in Real-World Environments" has been accepted to AsiaCCS'24. -->
+<!-- - 📑 *2024.12*, One paper "Understanding the Business of Online Affiliate Marketing: An Empirical Study" is accepted by INFOCOM'25. -->
+<!-- - 📑 *2024.01*, One paper "Decoding the MITRE Engenuity ATT&CK Enterprise Evaluation: An Analysis of EDR Performance in Real-World Environments" is accepted by AsiaCCS'24. -->
 
 <!-- - 📑 *2025.09*, Our paper "Mobile Platform Spyware Prevention: Insights, Challenges, and Outlook" accepted by the Journal of Cybersecurity (Chinese) -->
 <!-- - 🎉 *2025.05*, The student project "Chongming Niao: An Online Detection System for Highly Stealthy Threats in Massive Log Streams" won the National Second Prize in the Software Innovation Competition – Software System Security Track, along with the "Outstanding Faculty Advisor Award.” Congratulations to the participating students! \[[Link](http://www.ccsssc.com/notice)\] -->
@@ -210,6 +211,10 @@ Xiangmin Shen, **Zhenyuan Li**, Graham Burleigh, Lingzhi Wang, Yan Chen
 
 
 #### [期刊论文 (Journal Papers)]
+
+**[J11]** "Pangu: Semantics-Aware Logic Decoupling for Broken Access Control Detection in Embedded Systems"  
+*IEEE Transactions on Information Forensics & Security (TIFS)* · **CCF-A 期刊 (网络与信息安全)**  
+Zheyu Li, Cheng Shi, Ziqi Yang, **Zhenyuan Li**, Fan Zhang 
 
 **[J10]** "MazeRunner: Nonlinear Task and Clue Orchestration for LLM-driven Black-Box Automated Penetration Testing"  
 *Knowledge-based Systems* · **中科院一区**  
